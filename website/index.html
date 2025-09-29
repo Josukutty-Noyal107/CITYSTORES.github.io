@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CITY STORES — Pannimattom, Thodupuzha</title>
+  <meta name="description" content="CITY STORES — family-owned shop at Pannimattom, Thodupuzha. Stationery, bakery, grocery and more. Opposite St. Sebastians Church.">
+  <style>
+    :root{--accent:#0b6b4f;--muted:#6b6b6b;--bg:#fbfbfb}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:#111}
+    header{background:linear-gradient(90deg,#0b6b4f, #0b8a65);color:white;padding:28px 18px}
+    .container{max-width:1100px;margin:0 auto;padding:18px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:84px;height:84px;border-radius:12px;background:white;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(11,107,79,0.18)}
+    .logo h1{color:var(--accent);font-size:18px;margin:0}
+    h2{color:var(--accent);margin:10px 0}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:22px;margin-top:18px}
+    .card{background:white;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+
+    .hero{display:flex;gap:18px;align-items:center}
+    .hero img{width:100%;height:260px;object-fit:cover;border-radius:10px}
+    .hero .hero-text{flex:1}
+
+    .ad-banner{background:linear-gradient(90deg,#ffd54b,#ff8a00);padding:16px;border-radius:10px;color:#331a00;font-weight:700;text-align:center;margin-bottom:16px}
+
+    ul.products{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px}
+    ul.products li{flex:1 1 180px;background:#fff9f0;border-radius:10px;padding:12px;border:1px solid rgba(0,0,0,0.04)}
+    .boasts{margin-top:14px;padding:12px;border-left:4px solid var(--accent);background:#f7fffb;border-radius:8px}
+
+    .map{height:220px;border-radius:10px;overflow:hidden}
+    footer{padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+    @media (max-width:880px){.grid{grid-template-columns:1fr} .hero img{height:180px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <div class="logo">
+        <h1>CITY<br/>STORES</h1>
+      </div>
+      <div>
+        <div style="font-size:18px;font-weight:700">CITY STORES — Pannimattom</div>
+        <div style="font-size:14px;color:#def1e6;margin-top:4px">Owned by the Naduviledam family — Opposite St. Sebastians Church</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <!-- Advertisement banner -->
+    <div class="ad-banner card">
+      GRAND OPENING DEALS — Flat 10% off on daily bakery & grocery essentials! Visit CITY STORES today. Offer valid while stocks last.
+    </div>
+
+    <section class="grid">
+      <div>
+        <article class="card">
+          <div class="hero">
+            <img src="https://source.unsplash.com/1200x600/?supermarket" alt="CITY STORES supermarket front view"/>
+            <div class="hero-text">
+              <h2>Welcome to CITY STORES</h2>
+              <p style="margin-top:8px;color:var(--muted)">Located at Pannimattom, Thodupuzha (Idukki), CITY STORES is a warm, family-run shop stocking a wide range of everyday products — stationery, bakery items, groceries and more. We're right opposite St. Sebastians Church, Pannimattom, making us easy to find for the whole neighbourhood.</p>
+
+              <div class="boasts">
+                <strong>Why shoppers love CITY STORES</strong>
+                <ul style="margin:8px 0 0 18px;color:var(--muted)">
+                  <li>Fresh bakery goods baked daily</li>
+                  <li>Affordable prices & friendly service</li>
+                  <li>Wide stationery selection for students</li>
+                  <li>Home delivery within Pannimattom area</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <hr style="margin:18px 0;border:none;border-top:1px dashed #eee"/>
+
+          <h3>Our product categories</h3>
+          <ul class="products" aria-label="Product categories">
+            <li><strong>Stationery</strong><div style="font-size:13px;color:var(--muted)">Pens, notebooks, art supplies, school bags</div></li>
+            <li><strong>Bakery</strong><div style="font-size:13px;color:var(--muted)">Fresh bread, cakes, snacks</div></li>
+            <li><strong>Grocery</strong><div style="font-size:13px;color:var(--muted)">Daily staples, spices, packaged foods</div></li>
+            <li><strong>Household</strong><div style="font-size:13px;color:var(--muted)">Cleaning, kitchenware, personal care</div></li>
+            <li><strong>Beverages</strong><div style="font-size:13px;color:var(--muted)">Juices, tea, coffee, soft drinks</div></li>
+            <li><strong>Snacks</strong><div style="font-size:13px;color:var(--muted)">Local & branded chips, biscuits</div></li>
+          </ul>
+
+          <hr style="margin:18px 0;border:none;border-top:1px dashed #eee"/>
+
+          <h3>Advertisement & Offers</h3>
+          <p style="color:var(--muted)">Keep an eye on our weekly in-store advertisement for rotating discounts. Example: "Buy 2 loaves, get 1 biscuit free" or "Stationery kit at special festival price" — updated every Saturday.</p>
+
+        </article>
+
+        <article class="card" style="margin-top:18px">
+          <h3>About the Naduviledam family</h3>
+          <p style="color:var(--muted)">CITY STORES is proudly run by the Naduviledam family — generations of service to Pannimattom. Our mission is to provide quality goods with a personal touch: we know many of our customers by name and treat everyone like family.</p>
+
+          <h3 style="margin-top:12px">Testimonials</h3>
+          <blockquote style="margin:8px 0;padding:10px;background:#fffef6;border-radius:8px;border-left:4px solid #ffd54b;color:#6a4b00">"Best fresh bread in town — and the staff are always smiling." — R. Mathew</blockquote>
+          <blockquote style="margin:8px 0;padding:10px;background:#f6fffc;border-radius:8px;border-left:4px solid #0b6b4f;color:#0b6b4f">"My kids love shopping here for school supplies." — Anu P.</blockquote>
+        </article>
+      </div>
+
+      <!-- Sidebar / contact & location -->
+      <aside>
+        <div class="card">
+          <h3>Visit us</h3>
+          <p style="color:var(--muted);margin-bottom:8px">CITY STORES — Owned by the Naduviledam family</p>
+          <p style="font-weight:700">Address</p>
+          <address style="font-size:14px;line-height:1.4;color:var(--muted)">
+            India<br>
+            Kerala, Idukki<br>
+            Thodupuzha — Pannimattom 685588<br>
+            Opposite St. Sebastians Church, Pannimattom
+          </address>
+
+          <p style="margin-top:8px"><strong>Phone</strong>: +91‑xxxxxxxxxx (replace with real number)</p>
+          <p><strong>Opening hours</strong>: 7:30 AM — 9:00 PM (Everyday)</p>
+
+          <hr style="margin:12px 0;border:none;border-top:1px solid #f0f0f0"/>
+
+          <h3>Quick ad</h3>
+          <div style="padding:10px;background:#fff9f2;border-radius:8px">Stop by for today's bakery special — warm buns straight from the oven. Ask about our home-delivery slots for the week.</div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Find us on the map</h3>
+          <!-- NOTE: Replace the src with an actual Google Maps embed if you want live map. -->
+          <div class="map">
+            <img src="https://source.unsplash.com/800x400/?map,kerala" alt="Map placeholder — replace with Google Maps embed" style="width:100%;height:100%;object-fit:cover"/>
+          </div>
+
+          <p style="color:var(--muted);font-size:13px;margin-top:10px">Tip: To embed a live map, go to Google Maps &gt; Share &gt; Embed a map, then paste the iframe here.</p>
+        </div>
+
+        <div class="card" style="margin-top:16px;text-align:center">
+          <h3>Follow special offers</h3>
+          <p style="color:var(--muted);font-size:13px">Sign up to our weekly flyer in-store to receive specials and bakery previews.</p>
+          <button style="background:var(--accent);color:white;border:none;padding:10px 14px;border-radius:8px;cursor:pointer">Sign up in-store</button>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:22px" class="card">
+      <h3>Gallery — CITY STORES</h3>
+      <p style="color:var(--muted)">A small selection of photos from our store. (Replace images with your own photos.)</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:12px">
+        <img src="https://source.unsplash.com/600x400/?bakery" alt="Bakery" style="width:100%;height:140px;object-fit:cover;border-radius:8px"/>
+        <img src="https://source.unsplash.com/600x400/?groceries" alt="Groceries" style="width:100%;height:140px;object-fit:cover;border-radius:8px"/>
+        <img src="https://source.unsplash.com/600x400/?stationery" alt="Stationery" style="width:100%;height:140px;object-fit:cover;border-radius:8px"/>
+        <img src="https://source.unsplash.com/600x400/?supermarket" alt="Store interior" style="width:100%;height:140px;object-fit:cover;border-radius:8px"/>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      © CITY STORES — Naduviledam family • 685588 Pannimattom, Thodupuzha, Idukki, Kerala, India
+    </div>
+  </footer>
+
+</body>
+</html>
